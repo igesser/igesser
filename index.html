@@ -1,265 +1,183 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-base="">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>hi, i am igor</title>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    :root {
-      --bg: #f7f4f0;
-      --text: #1a1a1a;
-      --muted: #999;
-      --link-underline: #1a1a1a;
-      --font: 'DM Sans', sans-serif;
-      --size-body: 18px;
-      --size-label: 12px;
-      --size-header: 40px;
-    }
-
-    html {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font);
-      font-size: var(--size-body);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    body {
-      min-height: 100vh;
-      padding: 48px 56px 80px;
-      max-width: 1400px;
-      margin: 0 auto;
-    }
-
-    /* ── Header ── */
-    header {
-      margin-bottom: 52px;
-    }
-
-    h1 {
-      font-size: var(--size-header);
-      font-weight: 400;
-      line-height: 1.15;
-      letter-spacing: -0.5px;
-    }
-
-    /* ── Main grid ── */
-    .grid {
-      display: grid;
-      grid-template-columns: 420px 1fr 340px;
-      gap: 0 48px;
-      align-items: start;
-    }
-
-    /* ── Left column ── */
-    .col-left {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-    }
-
-    .photo {
-      width: 100%;
-      aspect-ratio: 4/3;
-      object-fit: cover;
-      display: block;
-      margin-bottom: 36px;
-      /* placeholder tint until real image is added */
-      background: #ddd;
-    }
-
-    .photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .links-group {
-      margin-bottom: 28px;
-    }
-
-    .links-label {
-      font-size: var(--size-label);
-      color: var(--muted);
-      letter-spacing: 0.08em;
-      text-transform: lowercase;
-      margin-bottom: 6px;
-    }
-
-
-    .links-group a {
-      display: inline-block;
-      color: var(--text);
-      text-decoration: none;
-      line-height: 1.7;
-      position: relative;
-    }
-
-    .links-group .link-row {
-      display: block;
-    }
-
-    .links-group a::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      bottom: 1px;
-      width: 0;
-      height: 1px;
-      background: var(--text);
-      transition: width 0.2s ease;
-    }
-
-    .links-group a:hover::after {
-      width: 100%;
-    }
-
-    /* ── Middle column ── */
-    .col-mid {
-      padding-top: 2px;
-    }
-
-    .col-mid p {
-      margin-bottom: 24px;
-    }
-
-    .col-mid p:last-child {
-      margin-bottom: 0;
-    }
-
-    .col-mid a {
-      color: var(--text);
-      text-underline-offset: 3px;
-      text-decoration-thickness: 1px;
-    }
-
-    .col-mid a:hover {
-      opacity: 0.5;
-      transition: opacity 0.15s;
-    }
-
-    /* ── Right column ── */
-    .col-right {
-      padding-top: 2px;
-    }
-
-    .col-right p {
-      line-height: 1.7;
-    }
-
-    .experience-item {
-      margin-bottom: 6px;
-    }
-
-    .experience-item .role {
-      color: var(--text);
-    }
-
-    .awards {
-      margin-top: 24px;
-      color: var(--muted);
-      font-size: 17px;
-    }
-
-    /* ── Responsive ── */
-    @media (max-width: 1024px) {
-      .grid {
-        grid-template-columns: 320px 1fr;
-        grid-template-rows: auto auto;
-      }
-
-      .col-right {
-        grid-column: 2;
-        grid-row: 1;
-        margin-bottom: 32px;
-      }
-
-      .col-mid {
-        grid-column: 2;
-        grid-row: 2;
-      }
-    }
-
-    @media (max-width: 700px) {
-      body {
-        padding: 36px 24px 60px;
-      }
-
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      .col-right {
-        grid-column: 1;
-        grid-row: auto;
-        margin-top: 32px;
-      }
-
-      .col-mid {
-        grid-column: 1;
-        grid-row: auto;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>igor ivanov — content, communities, communications</title>
+<meta name="description" content="igor ivanov, content director at setka. author communities, editorial formats and product experience. open to work, consulting and talks.">
+<meta property="og:title" content="igor ivanov — content, communities, communications">
+<meta property="og:description" content="igor ivanov, content director at setka. author communities, editorial formats and product experience. open to work, consulting and talks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://igesser.com/">
+<meta property="og:image" content="https://igesser.com/assets/img/igor.jpg">
+<link rel="canonical" href="https://igesser.com/">
+<link rel="alternate" hreflang="en" href="https://igesser.com/">
+<link rel="alternate" hreflang="ru" href="https://igesser.com/ru/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Igor Ivanov","url":"https://igesser.com/","jobTitle":"Content Director","worksFor":{"@type":"Organization","name":"Setka"},"knowsAbout":["content strategy","creator communities","editorial","communications","content marketing"]}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">skip to content</a>
 
-  <header>
-    <h1>hi, i am<br>igor</h1>
-  </header>
+<header class="topbar">
+  <a class="topbar-name" href="#hello">igor ivanov</a>
+  <span class="lang"><a href="./" aria-current="true">en</a> <a href="ru/" >ru</a></span>
+</header>
 
-  <main class="grid">
+<aside class="rail" id="rail">
+  <div class="rail-top">
+    <a class="rail-name" href="#hello">igor ivanov</a>
+    <span class="lang"><a href="./" aria-current="true">en</a> <a href="ru/" >ru</a></span>
+  </div>
+  <nav class="rail-nav">
+    <a href="#hello" data-nav data-pen="underline">hello</a>
+    <a href="#work" data-nav data-pen="underline">work</a>
+    <a href="#talks" data-nav data-pen="underline">talks</a>
+    <a href="#contact" data-nav data-pen="underline">contact</a>
+  </nav>
+  <div class="rail-icons">
+    <a href="https://t.me/igesser" target="_blank" rel="noopener" aria-label="telegram" title="telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l5.5 2M21 4l-3 15-6.5-4.5M21 4 8.5 13m0 0v6l3-4.5"/></svg></a>
+    <a href="https://www.linkedin.com/in/igor-ivanov-content/" target="_blank" rel="noopener" aria-label="linkedin" title="linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5V20M4 4.5v.5M9.5 20V9.5m0 4.5c0-2.5 1.6-4.5 4-4.5s4 1.5 4 4.5V20"/></svg></a>
+    <a href="mailto:gesser444@gmail.com" aria-label="email" title="email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6h17v12h-17zM3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a>
+  </div>
+  <p class="cap rail-meta">from moscow to belgrade<br>© 2026 igor ivanov</p>
+  <a class="btn btn-primary rail-cta" href="#contact" data-pen="circle">write to me</a>
+</aside>
 
-    <!-- Left column -->
-    <div class="col-left">
-      <div class="photo">
-        <!-- Replace src with your actual photo path, e.g. src="photo.png" -->
-        <img src="photo.png" alt="igor" onerror="this.parentElement.style.background='#e0dbd4'" />
-      </div>
+<div class="dock">
+  <button class="dock-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="rail" data-open="menu" data-close="close">
+    <span class="burger" aria-hidden="true"><i></i><i></i></span>
+    <span class="dock-label">menu</span>
+  </button>
+  <a class="btn btn-primary" href="#contact">write to me</a>
+</div>
 
-      <div class="links-group">
-        <div class="links-label">professional</div>
-        <span class="link-row"><a href="https://www.linkedin.com/in/igor-ivanov-content/" target="_blank" rel="noopener">linkedin</a></span>
-        <span class="link-row"><a href="https://setka.ru/users/e25b86a6-e78e-4059-b494-7d98cb6ef6b6" target="_blank" rel="noopener">setka</a></span>
-        <span class="link-row"><a href="cv.pdf" target="_blank" rel="noopener">cv</a></span>
-      </div>
+<main id="main">
 
-      <div class="links-group">
-        <div class="links-label">elsewhere</div>
-        <span class="link-row"><a href="https://www.facebook.com/igesser" target="_blank" rel="noopener">facebook</a></span>
-        <span class="link-row"><a href="https://www.instagram.com/igesser/" target="_blank" rel="noopener">instagram</a></span>
-        <span class="link-row"><a href="https://t.me/remindmetowrite" target="_blank" rel="noopener">tg channel (rus)</a></span>
+  <section class="sec hero" id="hello" data-section>
+    <div class="hero-text">
+      <h1 class="greet greet-en"><img src="assets/hand/greeting-en.svg" width="267" height="88" alt="hi, this is igor."></h1>
+      <div class="prose">
+        <p>over the past few years, the world has come up with a ton of ways to make content: formats, platforms, ai that writes faster than you can finish reading. and yet the essence of communication has barely changed in a thousand years. one person wants to say something to another, and it matters to them that the other one actually <span class="mark">hears<img class="draw" src="assets/hand/circle-round.svg" alt=""></span> it.</p>
+        <p>that's what i can help with.</p>
+        <p>right now i'm the content director at <a class="tl" href="https://setka.ru" target="_blank" rel="noopener" data-pen="underline">setka</a>, a professional social network by hh.ru. i'm building communications and content there in three areas: the author community, editorial formats and product experience — basically, how it feels for people to write inside the product.</p>
+        <p>before that, i led content marketing at yandex practicum. you might have read <a class="tl" href="https://thecode.media/" target="_blank" rel="noopener" data-pen="underline">kod</a> or <a class="tl" href="https://kinzhal.media/" target="_blank" rel="noopener" data-pen="underline">kinzhal</a> — the magazines we published there.</p>
+        <p>and i'm also part of the founding team of dobar dabar, a book bar in belgrade.</p>
+        <p>now: content director at setka<br>before: yandex practicum, look at media (rip), omd resolution, ikra</p>
       </div>
     </div>
+    <figure class="photo">
+      <img class="photo-img" src="assets/img/igor.jpg" width="400" height="400" alt="illustrated portrait of igor ivanov">
+      <figcaption class="photo-note" aria-hidden="true">
+        <img class="note-arrow" src="assets/hand/arrow-diagonal.svg" width="40" height="35" alt="">
+        <img class="note-text" src="assets/hand/note-this-is-me.svg" width="134" height="38" alt="">
+      </figcaption>
+    </figure>
+  </section>
 
-    <!-- Middle column -->
-    <div class="col-mid">
-      <p>i build things from zero — teams, content operations, media channels — whatever a business needs to actually exist and work.</p>
-
-      <p>at setka, my team and i helped grow the platform to over 700,000 posts and thousands of active authors. along the way we launched several award-winning editorial channels — <a href="https://setka.ru/communities/018f8673-5cea-423b-8170-6d46bdd5fdcd" target="_blank" rel="noopener">samozvanec</a>, <a href="https://setka.ru/communities/018f94eb-fc2e-4386-a27e-c8076ae1a770" target="_blank" rel="noopener">neirabotai</a>, <a href="https://setka.ru/communities/0197e50d-0008-443f-a882-29e16b48d955" target="_blank" rel="noopener">naim-taim</a>.</p>
-
-      <p>at yandex practicum, we launched <a href="https://thecode.media/" target="_blank" rel="noopener">kod</a> and <a href="https://kinzhal.media" target="_blank" rel="noopener">kinzal</a> and published over 200 content pieces — articles and funnels — to show what a real career in tech actually looks like.</p>
-
-      <p>i care about figuring out the story a company should actually be telling, not the one they think they should. then building the structure so it keeps working without you holding it together.</p>
-
-      <p>if you need someone to help with media, content strategy, or communications — <a href="mailto:gesser4444@gmail.com">let's talk</a>.</p>
+  <section class="sec work" id="work" data-section>
+    <div class="sec-head">
+      <h2 class="h2">selected work and numbers</h2>
+      <img class="doodle d-work" src="assets/hand/arrow-herringbone.svg" width="13" height="66" alt="">
     </div>
+    <div class="bento">
+      <article class="cell c-a raised pic">
+        <div class="cell-img"><img src="assets/img/naim-time.jpg" alt="" loading="lazy"></div>
+        <div class="cell-body">
+          <p class="cap">setka · community for people who hire</p>
+          <h3 class="cell-title"><a class="stretch" href="https://setka.ru/communities/0197e50d-0008-443f-a882-29e16b48d955" target="_blank" rel="noopener"><span data-pen="underline">naim-time: a hiring community</span></a></h3>
+          <p class="cell-more"><a class="tl" href="https://workspace.ru/cases/gildiya-nanimayuschih-menedzherov-i-velkam-boks/" target="_blank" rel="noopener" data-pen="underline">the case, with pictures ↗</a></p>
+          <p class="award"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v6a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 15v4M8 20h8"/></svg>tagline awards 2025 · silver</p>
+        </div>
+      </article>
+      <article class="cell c-b ink">
+        <p class="num">1,000,000</p>
+        <p class="cell-text">posts on setka in 2.5 years</p>
+      </article>
+      <article class="cell c-c sunk">
+        
+        <div class="cell-body">
+          <p class="cap">setka · research</p>
+          <h3 class="cell-title"><a class="stretch" href="https://drive.google.com/file/d/1Ispa6QtHn9c6vegHi9N2EUll1QcCjeRa/view" target="_blank" rel="noopener"><span data-pen="underline">a big study of impostor syndrome</span></a></h3>
+          <p class="award"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v6a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 15v4M8 20h8"/></svg>tagline awards 2025 · silver</p>
+        </div>
+      </article>
+      <article class="cell c-d raised">
+        
+        <div class="cell-body">
+          <p class="cap">setka · for authors</p>
+          <h3 class="cell-title"><a class="stretch" href="https://setka.ru/skills-map/" target="_blank" rel="noopener"><span data-pen="underline">setka authors' skills map</span></a></h3>
+        </div>
+      </article>
+      <article class="cell c-e raised pic side">
+        <div class="cell-img"><img src="assets/img/show.jpg" alt="" loading="lazy"></div>
+        <div class="cell-body">
+          <p class="cap">yandex practicum · video</p>
+          <h3 class="cell-title"><a class="stretch" href="https://www.youtube.com/watch?v=c4AlWlTcvCI&list=PL6HxJoN5S01QNTNMPDY0O7S1k8YCGaX4i" target="_blank" rel="noopener"><span data-pen="underline">yandex practicum's show about product management</span></a></h3>
+        </div>
+      </article>
+      <article class="cell c-f sunk pic">
+        <div class="cell-img"><img src="assets/img/kinzhal.jpg" alt="" loading="lazy"></div>
+        <div class="cell-body">
+          <p class="cap">yandex practicum · media</p>
+          <h3 class="cell-title"><a class="stretch" href="https://kinzhal.media/" target="_blank" rel="noopener"><span data-pen="underline">kinzhal magazine</span></a></h3>
+        </div>
+      </article>
+      <article class="cell c-g sunk pic">
+        <div class="cell-img"><img src="assets/img/kod.jpg" alt="" loading="lazy"></div>
+        <div class="cell-body">
+          <p class="cap">yandex practicum · media</p>
+          <h3 class="cell-title"><a class="stretch" href="https://thecode.media/" target="_blank" rel="noopener"><span data-pen="underline">kod (the code) magazine</span></a></h3>
+        </div>
+      </article>
+    </div>
+  </section>
 
-    <!-- Right column -->
-    <div class="col-right">
-      <div class="experience-item">content director, setka, 2023 – current</div>
-      <div class="experience-item">head of content, yandex practicum, 2019–2023</div>
-      <div class="experience-item">creative group head, look at media, 2016–2019</div>
-      <div class="experience-item">copywriter, omd group, 2014–2016</div>
-      <div class="experience-item">pr manager, ikra, 2013–2014</div>
-      <div class="awards">tagline awards: bronze ×2, silver ×2</div>
-  
+  <section class="sec talks" id="talks" data-section>
+    <h2 class="cap label">talks and essays</h2>
+    <ul class="list">
+        <li><a class="item" href="https://komreda.ru/setka" target="_blank" rel="noopener">
+          <span class="item-title"><span data-pen="underline">a conversation about content and setka</span></span>
+          <span class="cap">komreda · interview</span>
+        </a></li>
+        <li><a class="item" href="https://youtu.be/NrMsOtqWTuw" target="_blank" rel="noopener">
+          <span class="item-title"><span data-pen="underline">where do stories come from</span></span>
+          <span class="cap">conference talk · youtube</span>
+        </a></li>
+        <li><a class="item" href="https://youtu.be/sMKlS97UctE" target="_blank" rel="noopener">
+          <span class="item-title"><span data-pen="underline">brand-owned content and our magazines</span></span>
+          <span class="cap">meetup talk · youtube</span>
+        </a></li>
+    </ul>
+    <img class="doodle d-talks" src="assets/hand/hatch.svg" width="58" height="44" alt="">
+  </section>
+
+  <section class="sec contact" id="contact" data-section>
+    <p class="prose">i'm always up for a chat about media, content, communications, books and padel. drop me a line!</p>
+    <div class="cta">
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:gesser444@gmail.com" data-pen="circle">write an email</a>
+        <a class="btn btn-secondary" href="https://t.me/igesser" target="_blank" rel="noopener" data-pen="circle">message on telegram</a>
+      </div>
+      <div class="note" aria-hidden="true">
+        <img class="note-arrow" src="assets/hand/arrow-diagonal.svg" width="40" height="35" alt="">
+        <img class="note-text" src="assets/hand/note-i-read-everything.svg" width="208" height="58" alt="">
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span class="cap foot-meta">from moscow to belgrade · © 2026 igor ivanov</span>
+    <img class="foot-doodle" src="assets/hand/sun-small.svg" width="44" height="44" alt="">
+  </footer>
+</main>
+
+<script src="main.js" defer></script>
+</body>
+</html>
